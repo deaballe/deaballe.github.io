@@ -1,155 +1,580 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-seed="0" data-lens="all">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Andrea Balle — Operations · Knowledge Systems · Workflow Scaling</title>
-  <meta name="description" content="Operations-focused leader with research in knowledge management and hands-on experience scaling delivery systems.">
-  <meta property="og:title" content="Andrea Balle — Operations · Knowledge Systems · Workflow Scaling">
-  <meta property="og:description" content="Operations-focused leader with research in knowledge management and hands-on experience scaling delivery systems.">
+  <title>Andrea Balle, PhD — Knowledge Management, Operations &amp; Open-Source Tools</title>
+  <meta name="description" content="Andrea Balle (PhD in Management, BSc in Computer Science) bridges peer-reviewed Knowledge Management research with operational governance and open-source tools on GitHub.">
+  <meta property="og:title" content="Andrea Balle, PhD — Knowledge Management, Operations &amp; Open-Source Tools">
+  <meta property="og:description" content="Bridging peer-reviewed Knowledge Management research with operational governance and open-source software.">
   <meta property="og:image" content="https://deaballe.github.io/assets/photo.png">
   <meta property="og:type" content="website">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Spectral:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
+  <a class="skip-link" href="#main-content" data-i18n="skip">Skip to main content</a>
 
-  <!-- Hero -->
-  <header class="hero" id="about">
-    <div class="container">
-      <div class="hero__top">
-        <a href="#about" class="hero__logo">A.Balle</a>
-        <nav class="hero__nav" aria-label="Primary">
-          <a href="#about">About</a>
-          <a href="#work">Work</a>
-          <a href="#ai-build">AI Build</a>
-          <a href="#insight">Insight</a>
-          <a href="#contact">Contact</a>
-        </nav>
-      </div>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Andrea Balle — Home">
+        <svg id="brand-mark" class="brand-mark" viewBox="0 0 36 36" width="32" height="32" aria-hidden="true"></svg>
+        <span class="brand-name">Andrea Balle</span>
+      </a>
 
-      <div class="hero__body">
-        <div class="hero__content">
-          <p class="hero__tagline">✦ Operations · Knowledge Systems · Workflow Scaling</p>
-          <h1 class="hero__name">Andrea Balle</h1>
-          <p class="hero__bio">Operations-focused leader with research in knowledge management and hands-on experience scaling delivery systems. I map how knowledge flows first — then build workflows that hold up at scale.</p>
-        </div>
-        <div class="hero__photo-wrap">
-          <img class="hero__photo" src="assets/photo.png" alt="Andrea Balle" width="380" height="507">
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#github" data-i18n="nav.github">GitHub</a>
+        <a href="#research" data-i18n="nav.research">Research</a>
+        <a href="#experience" data-i18n="nav.experience">Track Record</a>
+        <a href="#connect" data-i18n="nav.connect">Connect</a>
+      </nav>
+
+      <div class="header-controls">
+        <button type="button" class="seed-pill" id="seed-trigger" aria-label="Cycle parametric geometric seed">
+          <span class="seed-dot" aria-hidden="true"></span>
+          <span class="seed-label">SEED</span>
+          <code class="seed-code" id="seed-code">KM-2026</code>
+          <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12a9 9 0 1 1-2.64-6.36"/>
+            <path d="M21 3v6h-6"/>
+          </svg>
+        </button>
+
+        <div class="lang-switch" role="group" aria-label="Language switch">
+          <button type="button" class="lang-btn" data-lang-set="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang-set="pt" aria-pressed="false">PT</button>
         </div>
       </div>
     </div>
   </header>
 
-  <div class="section-divider" aria-hidden="true"></div>
+  <main id="main-content">
+    <!-- Hero / First Viewport -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-field" aria-hidden="true">
+        <svg id="seed-canvas" class="seed-canvas" viewBox="0 0 880 700" preserveAspectRatio="xMidYMid slice"></svg>
+      </div>
 
-  <main>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1 id="hero-heading" class="hero-title" data-i18n-html="hero.title">
+            <span class="hero-line">Knowledge flows.</span>
+            <span class="hero-line hero-title-accent">Systems scale.</span>
+          </h1>
 
-    <!-- Work I'm Proud Of -->
-    <section class="section section--cream" id="work">
+          <p class="hero-lead" data-i18n="hero.lead">
+            PhD in Management and BSc in Computer Science turning empirical knowledge-management research into open-source instruments, product governance, and public-sector strategy.
+          </p>
+
+          <p class="hero-credentials" data-i18n="hero.credentials">
+            Postdoc Researcher at PUCRS · Strategic Advisor at SPGG-RS · Educational Director at Momoi Labs
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://github.com/deaballe" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/>
+              </svg>
+              <span data-i18n="hero.ctaGithub">Explore GitHub</span>
+              <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7"/>
+                <path d="M7 7h10v10"/>
+              </svg>
+            </a>
+
+            <a class="btn btn-secondary" href="#research" data-i18n="hero.ctaResearch">
+              Publications &amp; Lattes
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-stage" aria-label="Portrait and featured repositories">
+          <figure class="portrait-plate">
+            <img
+              class="portrait-img"
+              src="assets/photo.png"
+              alt="Andrea Balle wearing glasses and an olive-green and cream woven geometric shawl"
+              width="380"
+              height="507"
+            >
+            <figcaption class="portrait-caption">
+              <span class="portrait-name">Andrea Raymundo Balle</span>
+              <span class="portrait-loc" data-i18n="hero.location">Porto Alegre, Brazil · Dual PhD (PUCRS &amp; ISEG Lisbon)</span>
+            </figcaption>
+          </figure>
+
+          <div class="hero-instruments" aria-label="Quick links to featured GitHub repositories">
+            <a class="instrument-row" href="https://github.com/deaballe/professor-strix" target="_blank" rel="noopener noreferrer">
+              <div class="instrument-main">
+                <span class="instrument-slug">deaballe/professor-strix</span>
+                <span class="instrument-summary" data-i18n="hero.strixShort">Multi-model academic peer-review simulation</span>
+              </div>
+              <span class="instrument-lang">Python</span>
+            </a>
+
+            <a class="instrument-row" href="https://github.com/deaballe/knowledge-lever-simulator" target="_blank" rel="noopener noreferrer">
+              <div class="instrument-main">
+                <span class="instrument-slug">deaballe/knowledge-lever-simulator</span>
+                <span class="instrument-summary" data-i18n="hero.leverShort">PLS-SEM strategy simulator for SMEs</span>
+              </div>
+              <span class="instrument-lang">TypeScript</span>
+            </a>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Parametric Seed & Domain Tuning Rail anchoring the fold -->
       <div class="container">
-        <h2 class="section__title">Work I'm Proud Of</h2>
-        <div class="cards">
-
-          <article class="card">
-            <h3 class="card__title">Comida Invisível — Invisible Food</h3>
-            <p class="card__desc">Among my responsibilities, I led the Verra certification process, which was approved with zero modifications.</p>
-            <a class="card__link" href="https://app.comidainvisivel.com.br/" target="_blank" rel="noopener noreferrer">View →</a>
-          </article>
-
-          <article class="card">
-            <h3 class="card__title">Academic Production</h3>
-            <p class="card__desc">Multiple publications in international peer-reviewed journals focused on management.</p>
-            <a class="card__link" href="https://scholar.google.com/citations?hl=pt-BR&user=KBEnzrEAAAAJ&view_op=list_works" target="_blank" rel="noopener noreferrer">View →</a>
-          </article>
-
-          <article class="card">
-            <h3 class="card__title">Mozilla Firefox</h3>
-            <p class="card__desc">Contributor — search my name on the credits page.</p>
-            <a class="card__link" href="https://www.mozilla.org/credits/" target="_blank" rel="noopener noreferrer">View →</a>
-          </article>
-
+        <div class="lens-rail" role="region" aria-label="Parametric seed and domain selector">
+          <div class="lens-buttons" role="group" aria-label="Seed harmony presets">
+            <button type="button" class="lens-btn is-active" aria-pressed="true" data-lens-set="all" data-seed-index="0">
+              <span class="lens-indicator" aria-hidden="true"></span>
+              <span data-i18n="lens.all">Overview</span>
+            </button>
+            <button type="button" class="lens-btn" aria-pressed="false" data-lens-set="code" data-seed-index="3">
+              <span class="lens-indicator" aria-hidden="true"></span>
+              <span data-i18n="lens.code">Research to Code</span>
+            </button>
+            <button type="button" class="lens-btn" aria-pressed="false" data-lens-set="research" data-seed-index="1">
+              <span class="lens-indicator" aria-hidden="true"></span>
+              <span data-i18n="lens.research">Scholarship &amp; DOIs</span>
+            </button>
+            <button type="button" class="lens-btn" aria-pressed="false" data-lens-set="operations" data-seed-index="2">
+              <span class="lens-indicator" aria-hidden="true"></span>
+              <span data-i18n="lens.operations">Governance &amp; Product</span>
+            </button>
+          </div>
+          <div class="lens-status" aria-live="polite">
+            <span class="lens-status-text" id="lens-status-text" data-i18n="lens.statusAll">Seed KM-2026 · full trajectory synchronized</span>
+          </div>
         </div>
       </div>
     </section>
 
-    <div class="section-divider" aria-hidden="true"></div>
-
-    <!-- Built with AI -->
-    <section class="section section--green pattern-bg" id="ai-build">
+    <!-- Open-Source Instruments (Committed Forest Pine Region) -->
+    <section class="band band-pine" id="github" data-domain="code" aria-labelledby="github-heading">
       <div class="container">
-        <h2 class="section__title">Built with AI</h2>
-        <div class="cards cards--single">
-          <article class="card">
-            <h3 class="card__title">Presidential Polls Brazil 2026 - Business Analysis</h3>
-            <p class="card__desc">A vibe coded app built to show the impact of Brazilian elections on AgencyHires, Free The Founder, and Shadow Light Studios. It brings together a hot topic from my world and valuable data for your business.</p>
-            <a class="card__link" href="https://pesquisas-eleitorais-eight.vercel.app/" target="_blank" rel="noopener noreferrer">View →</a>
+        <div class="section-header section-header-split">
+          <div>
+            <h2 id="github-heading" class="section-title" data-i18n="github.title">Open-Source Instruments on GitHub</h2>
+            <p class="section-intro" data-i18n="github.intro">
+              Tools built directly from research methodology and organizational theory, published openly to test ideas in working code.
+            </p>
+          </div>
+          <a class="band-action" href="https://github.com/deaballe" target="_blank" rel="noopener noreferrer">
+            <code class="mono-inline">github.com/deaballe</code>
+            <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17 17 7"/>
+              <path d="M7 7h10v10"/>
+            </svg>
+          </a>
+        </div>
+
+        <div class="repo-showcase">
+          <article class="repo-feature">
+            <svg class="repo-weave" data-repo-weave="0" viewBox="0 0 180 180" aria-hidden="true"></svg>
+            <div class="repo-meta-line">
+              <code class="repo-path">deaballe / professor-strix</code>
+              <span class="repo-stack" data-i18n="github.strixStack">Python · Multi-Model Workflow</span>
+            </div>
+            <h3 class="repo-title">Professor Strix</h3>
+            <p class="repo-desc" data-i18n="github.strixDesc">
+              A realistic academic peer-review simulation skill for researchers to expose methodological flaws, structural gaps, and scope mismatches before submitting a manuscript to a real journal or special issue. Runs editorial desk-reject screening, independent multi-model reviewers, decision letters, and multi-round rebuttal cycles in any language.
+            </p>
+            <div class="repo-bridge">
+              <span class="bridge-tag" data-i18n="github.strixTag">Research × AI Engineering</span>
+              <a class="repo-cta" href="https://github.com/deaballe/professor-strix" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="github.viewRepo">Inspect repository</span>
+                <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14"/>
+                  <path d="m13 5 7 7-7 7"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="repo-feature">
+            <svg class="repo-weave" data-repo-weave="1" viewBox="0 0 180 180" aria-hidden="true"></svg>
+            <div class="repo-meta-line">
+              <code class="repo-path">deaballe / knowledge-lever-simulator</code>
+              <span class="repo-stack" data-i18n="github.leverStack">TypeScript · PLS-SEM</span>
+            </div>
+            <h3 class="repo-title">Knowledge Lever Simulator for SMEs</h3>
+            <p class="repo-desc" data-i18n="github.leverDesc">
+              A manager-facing interactive simulator translating the empirical PLS-SEM structural equation model from Oliveira et al. (2020) into live strategic scenarios. Demonstrates how knowledge sharing, intellectual capital, and absorptive capacity interact to drive innovation and organizational performance in small and medium enterprises.
+            </p>
+            <div class="repo-bridge">
+              <span class="bridge-tag" data-i18n="github.leverTag">J. Intellectual Capital (2020) · Live Code</span>
+              <a class="repo-cta" href="https://github.com/deaballe/knowledge-lever-simulator" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="github.viewRepo">Inspect repository</span>
+                <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14"/>
+                  <path d="m13 5 7 7-7 7"/>
+                </svg>
+              </a>
+            </div>
           </article>
         </div>
-      </div>
-    </section>
 
-    <div class="section-divider" aria-hidden="true"></div>
-
-    <!-- Why Free The Founder -->
-    <section class="section section--cream" id="insight">
-      <div class="container">
-        <h2 class="section__title">Why Free The Founder</h2>
-
-        <div class="insight-block">
-          <h3 class="insight-block__title">Connection</h3>
-          <p class="insight-block__text">I looked up Free The Founder because your focus on scaling workflow systems deeply connects with my published research in the Journal of Knowledge Management on how knowledge sharing drives team performance. In my previous role at FAST Soluções Tecnológicas I applied these concepts to orchestrate an operational turnaround for a mature software platform where workflow research and systematic validation doubled team output and reduced bugs by thirty percent. I truly believe that institutional knowledge is the essential foundation for any automation which is why I analyze it first to ensure the underlying processes are completely solid.</p>
-        </div>
-
-        <div class="insight-block">
-          <h3 class="insight-block__title">My First Week</h3>
-          <p class="insight-block__text">During my first week I would love to support your operational vision by mapping out the knowledge flows within your current delivery templates to help identify hidden bottlenecks or single points of failure. Drawing from my experience with Lean and Scrum frameworks I would focus on auditing these data validation steps to see where we can protect the system from friction. My goal is to collaborate with your established structure and provide actionable insights that help your automated workflows scale smoothly for your clients.</p>
+        <div class="github-footer-bar">
+          <p data-i18n="github.moreNote">
+            Also exploring public-sector media monitoring, electoral data analysis, and educational tooling across GitHub, Labs, and Momoi Labs.
+          </p>
+          <a class="btn btn-light" href="https://github.com/deaballe?tab=repositories" target="_blank" rel="noopener noreferrer">
+            <span data-i18n="github.allRepos">View all repositories on GitHub</span>
+            <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17 17 7"/>
+              <path d="M7 7h10v10"/>
+            </svg>
+          </a>
         </div>
       </div>
     </section>
 
-    <div class="section-divider" aria-hidden="true"></div>
+    <!-- Proportional Parametric Stepped-Diamond Lattice Divider -->
+    <div class="seed-divider-wrap" aria-hidden="true">
+      <svg id="seed-divider" class="seed-divider" viewBox="0 0 1440 56" preserveAspectRatio="xMidYMid slice"></svg>
+    </div>
 
-    <!-- Get in Touch -->
-    <section class="section section--dark pattern-bg pattern-bg--dark" id="contact">
+    <!-- Peer-Reviewed Research (Warm Mineral Mist Region) -->
+    <section class="band band-mist" id="research" data-domain="research" aria-labelledby="research-heading">
       <div class="container">
-        <h2 class="section__title">Get in Touch</h2>
-        <ul class="contact-links">
-          <li>
-            <a href="mailto:arballe@gmail.com">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-              arballe@gmail.com
+        <div class="section-header section-header-split">
+          <div>
+            <h2 id="research-heading" class="section-title" data-i18n="research.title">Selected Peer-Reviewed Research</h2>
+            <p class="section-intro" data-i18n="research.intro">
+              International journal publications investigating knowledge sharing, absorptive capacity, intellectual capital, science parks, and free/open-source software communities.
+            </p>
+          </div>
+          <div class="academic-links">
+            <a class="inline-profile-link" href="https://scholar.google.com/citations?user=KBEnzrEAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+            <a class="inline-profile-link" href="http://lattes.cnpq.br/1199231751391516" target="_blank" rel="noopener noreferrer">Lattes CNPq</a>
+            <a class="inline-profile-link" href="https://orcid.org/0000-0003-2521-5342" target="_blank" rel="noopener noreferrer">ORCID</a>
+          </div>
+        </div>
+
+        <ol class="paper-ledger">
+          <li class="paper-row">
+            <span class="paper-year">2020</span>
+            <div class="paper-body">
+              <h3 class="paper-title">
+                <a href="https://doi.org/10.1108/jic-04-2019-0077" target="_blank" rel="noopener noreferrer">
+                  Knowledge sharing, intellectual capital and organizational results in SMEs: are they related?
+                </a>
+              </h3>
+              <p class="paper-venue">
+                <em>Journal of Intellectual Capital</em>
+                <span class="venue-sep" aria-hidden="true">·</span>
+                <span data-i18n="research.paper1Note">Empirical PLS-SEM foundation behind Knowledge Lever Simulator</span>
+              </p>
+            </div>
+            <a class="paper-doi" href="https://doi.org/10.1108/jic-04-2019-0077" target="_blank" rel="noopener noreferrer">
+              <code>10.1108/jic-04-2019-0077</code>
+              <svg class="icon icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
             </a>
           </li>
-          <li>
-            <a href="https://www.linkedin.com/in/andreaballe/" target="_blank" rel="noopener noreferrer">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 4.126 0 2.062 2.062 0 0 1-2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-              LinkedIn
+
+          <li class="paper-row">
+            <span class="paper-year">2020</span>
+            <div class="paper-body">
+              <h3 class="paper-title">
+                <a href="https://doi.org/10.1108/jkm-12-2019-0686" target="_blank" rel="noopener noreferrer">
+                  Knowledge sharing and absorptive capacity: interdependency and complementarity
+                </a>
+              </h3>
+              <p class="paper-venue">
+                <em>Journal of Knowledge Management</em>
+                <span class="venue-sep" aria-hidden="true">·</span>
+                <span data-i18n="research.paper2Note">Organizational learning &amp; capability dynamics</span>
+              </p>
+            </div>
+            <a class="paper-doi" href="https://doi.org/10.1108/jkm-12-2019-0686" target="_blank" rel="noopener noreferrer">
+              <code>10.1108/jkm-12-2019-0686</code>
+              <svg class="icon icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
             </a>
           </li>
-          <li>
-            <a href="https://github.com/deaballe" target="_blank" rel="noopener noreferrer">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
-              GitHub
+
+          <li class="paper-row">
+            <span class="paper-year">2019</span>
+            <div class="paper-body">
+              <h3 class="paper-title">
+                <a href="https://doi.org/10.1108/jkm-05-2018-0328" target="_blank" rel="noopener noreferrer">
+                  Interorganizational knowledge sharing in a science and technology park: the use of knowledge sharing mechanisms
+                </a>
+              </h3>
+              <p class="paper-venue">
+                <em>Journal of Knowledge Management</em>
+                <span class="venue-sep" aria-hidden="true">·</span>
+                <span data-i18n="research.paper3Note">Innovation ecosystems &amp; cross-company mechanisms</span>
+              </p>
+            </div>
+            <a class="paper-doi" href="https://doi.org/10.1108/jkm-05-2018-0328" target="_blank" rel="noopener noreferrer">
+              <code>10.1108/jkm-05-2018-0328</code>
+              <svg class="icon icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
             </a>
           </li>
-          <li>
-            <a href="https://scholar.google.com/citations?hl=pt-BR&user=KBEnzrEAAAAJ&view_op=list_works" target="_blank" rel="noopener noreferrer">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 .001 14.001A7 7 0 0 0 12 10z"/></svg>
-              Google Scholar
+
+          <li class="paper-row">
+            <span class="paper-year">2018</span>
+            <div class="paper-body">
+              <h3 class="paper-title">
+                <a href="https://doi.org/10.1002/kpm.1569" target="_blank" rel="noopener noreferrer">
+                  The life cycle process of knowledge sharing in free software communities: Sharing profiles and motivations
+                </a>
+              </h3>
+              <p class="paper-venue">
+                <em>Knowledge and Process Management</em>
+                <span class="venue-sep" aria-hidden="true">·</span>
+                <span data-i18n="research.paper4Note">Free/Open-Source Software (FOSS) governance &amp; communities of practice</span>
+              </p>
+            </div>
+            <a class="paper-doi" href="https://doi.org/10.1002/kpm.1569" target="_blank" rel="noopener noreferrer">
+              <code>10.1002/kpm.1569</code>
+              <svg class="icon icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
             </a>
           </li>
-        </ul>
+
+          <li class="paper-row">
+            <span class="paper-year">2017</span>
+            <div class="paper-body">
+              <h3 class="paper-title">
+                <a href="https://doi.org/10.1177/0266382117711331" target="_blank" rel="noopener noreferrer">
+                  Knowledge sharing among companies in a science and technology park
+                </a>
+              </h3>
+              <p class="paper-venue">
+                <em>Business Information Review</em>
+                <span class="venue-sep" aria-hidden="true">·</span>
+                <span data-i18n="research.paper5Note">Inter-firm collaboration &amp; knowledge flows</span>
+              </p>
+            </div>
+            <a class="paper-doi" href="https://doi.org/10.1177/0266382117711331" target="_blank" rel="noopener noreferrer">
+              <code>10.1177/0266382117711331</code>
+              <svg class="icon icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+            </a>
+          </li>
+        </ol>
       </div>
     </section>
 
+    <!-- Track Record, Governance & Academic Credentials (Soft Sage Surface) -->
+    <section class="band band-sage" id="experience" data-domain="operations" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="experience-heading" class="section-title" data-i18n="exp.title">Governance, Product &amp; Academic Track Record</h2>
+          <p class="section-intro" data-i18n="exp.intro">
+            Over a decade translating complex systems: from global performance engineering and carbon-accounting certification to state reconstruction pipelines and graduate teaching.
+          </p>
+        </div>
+
+        <div class="trajectory-grid">
+          <div class="trajectory-col">
+            <h3 class="col-heading" data-i18n="exp.colWork">Leadership, Operations &amp; Teaching</h3>
+            <ul class="timeline-list">
+              <li class="timeline-item">
+                <div class="timeline-period">2025–<span data-i18n="exp.present">Present</span></div>
+                <div class="timeline-content">
+                  <h4 class="timeline-role" data-i18n="exp.spggRole">Strategic Project &amp; Operations Advisor · SPGG-RS</h4>
+                  <p class="timeline-detail" data-i18n="exp.spggDesc">
+                    Technical Advisory Team (ASTEC) for FUNRIGS, Rio Grande do Sul's R$ 14.5B State Reconstruction Fund. Mixed-methods strategic research, project portfolio validation, governance pipelines, and cross-secretariat capacity building.
+                  </p>
+                </div>
+              </li>
+
+              <li class="timeline-item">
+                <div class="timeline-period">2025–<span data-i18n="exp.present">Present</span></div>
+                <div class="timeline-content">
+                  <h4 class="timeline-role" data-i18n="exp.momoiRole">Educational Director (Volunteer) · Momoi Labs</h4>
+                  <p class="timeline-detail" data-i18n="exp.momoiDesc">
+                    Product discovery, data analysis, and hands-on coding for independent educational tools and open learning experiments.
+                  </p>
+                </div>
+              </li>
+
+              <li class="timeline-item">
+                <div class="timeline-period">2023–2025</div>
+                <div class="timeline-content">
+                  <h4 class="timeline-role" data-i18n="exp.fastRole">Product Insights, Discovery &amp; Governance · FAST Soluções Tecnológicas</h4>
+                  <p class="timeline-detail" data-i18n="exp.fastDesc">
+                    Led end-to-end product discovery and technical requirements for an enterprise CO₂ Inventory Tool that passed Verra Certification with zero requested modifications on first submission.
+                  </p>
+                </div>
+              </li>
+
+              <li class="timeline-item">
+                <div class="timeline-period">2019–2025</div>
+                <div class="timeline-content">
+                  <h4 class="timeline-role" data-i18n="exp.unifbvRole">Graduate Professor, Researcher &amp; Lab Director · UniFBV Wyden</h4>
+                  <p class="timeline-detail" data-i18n="exp.unifbvDesc">
+                    Faculty in the Master's Program in Business Management and IT/Administration departments; also led tech-vertical product portfolio &amp; operations research across 4 university centers (Wyden Educacional, 2022–2023).
+                  </p>
+                </div>
+              </li>
+
+              <li class="timeline-item">
+                <div class="timeline-period">2011–2019</div>
+                <div class="timeline-content">
+                  <h4 class="timeline-role" data-i18n="exp.earlyRole">Engineering, Agile Delivery &amp; Open-Source Foundations</h4>
+                  <p class="timeline-detail" data-i18n="exp.earlyDesc">
+                    International Project Manager between PUCRS and ISEG Lisbon (2017–2019); Scrum Master &amp; Quality Strategy at Grupo RBS (2014–2015); Performance Engineering Lead Analyst at Dell (2011–2014, 4× On The Spot Award); Mozilla Firefox contributor listed on the San Francisco Mozilla Monument.
+                  </p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="trajectory-col trajectory-col-aside">
+            <h3 class="col-heading" data-i18n="exp.colEdu">Academic Credentials</h3>
+            <ul class="credential-list">
+              <li class="credential-item">
+                <span class="credential-year" data-i18n="exp.current">Current</span>
+                <div>
+                  <div class="credential-degree" data-i18n="edu.postdoc">Postdoctoral Researcher</div>
+                  <div class="credential-school">PUCRS</div>
+                </div>
+              </li>
+
+              <li class="credential-item">
+                <span class="credential-year">2015–2019</span>
+                <div>
+                  <div class="credential-degree" data-i18n="edu.phd">Dual PhD in Management (Highest Honors)</div>
+                  <div class="credential-school" data-i18n="edu.phdSchool">PUCRS &amp; ISEG, University of Lisbon · Voto de Louvor e Mérito</div>
+                </div>
+              </li>
+
+              <li class="credential-item">
+                <span class="credential-year">2013–2015</span>
+                <div>
+                  <div class="credential-degree" data-i18n="edu.msc">MSc in IT Administration &amp; Management</div>
+                  <div class="credential-school">PUCRS</div>
+                </div>
+              </li>
+
+              <li class="credential-item">
+                <span class="credential-year">2004–2011</span>
+                <div>
+                  <div class="credential-degree" data-i18n="edu.bsc">BSc in Computer Science</div>
+                  <div class="credential-school">UFRGS</div>
+                </div>
+              </li>
+
+              <li class="credential-item">
+                <span class="credential-year">2025–2026</span>
+                <div>
+                  <div class="credential-degree" data-i18n="edu.hr">Associate's Degree in Human Resources Management</div>
+                  <div class="credential-school" data-i18n="edu.hrSchool">Centro Universitário União das Américas (Uniamérica)</div>
+                </div>
+              </li>
+            </ul>
+
+            <h3 class="col-heading col-heading-spaced" data-i18n="exp.colCerts">Certifications &amp; Languages</h3>
+            <p class="aside-prose" data-i18n="exp.certsText">
+              Certified Scrum Master (Scrum Alliance) · Google Data Analytics Professional Certificate · ICT Governance for Digital Government.
+            </p>
+            <dl class="lang-matrix">
+              <div><dt data-i18n="langs.pt">Portuguese</dt><dd data-i18n="langs.native">Native</dd></div>
+              <div><dt data-i18n="langs.en">English</dt><dd data-i18n="langs.bilingual">Bilingual</dd></div>
+              <div><dt data-i18n="langs.es">Spanish</dt><dd data-i18n="langs.pro">Professional</dd></div>
+              <div><dt data-i18n="langs.fr">French</dt><dd data-i18n="langs.working">Working</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Connect & Ecosystem (Committed Deep Forest Pine Footer Band) -->
+    <section class="band band-pine band-close" id="connect" aria-labelledby="connect-heading">
+      <div class="container">
+        <div class="connect-grid">
+          <div class="connect-lead">
+            <h2 id="connect-heading" class="section-title" data-i18n="connect.title">Let's Connect</h2>
+            <p class="section-intro" data-i18n="connect.intro">
+              Open to conversations on research collaborations, knowledge-management systems, strategic operations, and open-source tools.
+            </p>
+            <a class="email-cta" href="mailto:andrea@andreaballe.com">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"/>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+              </svg>
+              <span>andrea@andreaballe.com</span>
+            </a>
+          </div>
+
+          <div class="connect-columns">
+            <div>
+              <h3 class="connect-group-title" data-i18n="connect.profiles">Code &amp; Academic Profiles</h3>
+              <ul class="directory-list">
+                <li>
+                  <a href="https://github.com/deaballe" target="_blank" rel="noopener noreferrer" class="directory-link directory-link-primary">
+                    <span>GitHub</span>
+                    <code>github.com/deaballe</code>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://www.linkedin.com/in/andreaballe" target="_blank" rel="noopener noreferrer" class="directory-link">
+                    <span>LinkedIn</span>
+                    <code>in/andreaballe</code>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://scholar.google.com/citations?user=KBEnzrEAAAAJ" target="_blank" rel="noopener noreferrer" class="directory-link">
+                    <span>Google Scholar</span>
+                    <code>KBEnzrEAAAAJ</code>
+                  </a>
+                </li>
+                <li>
+                  <a href="http://lattes.cnpq.br/1199231751391516" target="_blank" rel="noopener noreferrer" class="directory-link">
+                    <span>Currículo Lattes</span>
+                    <code>CNPq</code>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://orcid.org/0000-0003-2521-5342" target="_blank" rel="noopener noreferrer" class="directory-link">
+                    <span>ORCID</span>
+                    <code>0000-0003-2521-5342</code>
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            <div>
+              <h3 class="connect-group-title" data-i18n="connect.ecosystem">Labs &amp; Personal Home</h3>
+              <ul class="directory-list">
+                <li>
+                  <a href="https://andreaballe.com/" target="_blank" rel="noopener noreferrer" class="directory-link">
+                    <span>andreaballe.com</span>
+                    <span class="dir-note" data-i18n="connect.homeNote">Personal &amp; teaching</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://labs.andreaballe.com" target="_blank" rel="noopener noreferrer" class="directory-link">
+                    <span>labs.andreaballe.com</span>
+                    <span class="dir-note" data-i18n="connect.labsNote">Open experiments</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://momoi-labs.dev/" target="_blank" rel="noopener noreferrer" class="directory-link">
+                    <span>momoi-labs.dev</span>
+                    <span class="dir-note" data-i18n="connect.momoiNote">Educational lab</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <footer class="footer">
-    <div class="container">© 2026 Andrea Balle</div>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Andrea Balle</span>
+      <span class="footer-seed" id="footer-seed">SEED · KM-2026</span>
+    </div>
   </footer>
 
+  <script src="js/main.js"></script>
 </body>
 </html>

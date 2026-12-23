@@ -1,0 +1,481 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-23T21:05:00Z",
+  "title": "Design System: Andrea Balle — Living Seed",
+  "extensions": {
+    "colorMeta": {
+      "forest-pine": {
+        "role": "primary",
+        "displayName": "Forest Pine",
+        "canonical": "#1E4032",
+        "tonalRamp": [
+          "#0D1E17",
+          "#142D23",
+          "#1E4032",
+          "#2D5B48",
+          "#457B64",
+          "#6FA08A",
+          "#A8C9B9",
+          "#E5F0EA"
+        ]
+      },
+      "pine-deep": {
+        "role": "primary",
+        "displayName": "Pine Deep",
+        "canonical": "#13281F",
+        "tonalRamp": [
+          "#09140F",
+          "#13281F",
+          "#1E3B2F",
+          "#2D5344",
+          "#467060",
+          "#6F9687",
+          "#A9C4B9",
+          "#E6F0EC"
+        ]
+      },
+      "botanical-moss": {
+        "role": "primary",
+        "displayName": "Botanical Moss",
+        "canonical": "#3B6F56",
+        "tonalRamp": [
+          "#12261C",
+          "#1E3D2E",
+          "#2C5642",
+          "#3B6F56",
+          "#588D73",
+          "#81B099",
+          "#B4D3C3",
+          "#E9F3EE"
+        ]
+      },
+      "signal-crimson": {
+        "role": "secondary",
+        "displayName": "Signal Crimson",
+        "canonical": "#B82438",
+        "tonalRamp": [
+          "#3B0A11",
+          "#61111C",
+          "#8B1929",
+          "#B82438",
+          "#D14A5C",
+          "#E27B89",
+          "#F0B1BA",
+          "#FBE6E9"
+        ]
+      },
+      "signal-crimson-hover": {
+        "role": "secondary",
+        "displayName": "Signal Crimson Hover",
+        "canonical": "#961A2B",
+        "tonalRamp": [
+          "#33080E",
+          "#570E18",
+          "#7A1523",
+          "#961A2B",
+          "#BC3B4D",
+          "#D66C7A",
+          "#EBAAB3",
+          "#FAE4E7"
+        ]
+      },
+      "warm-ochre": {
+        "role": "tertiary",
+        "displayName": "Warm Ochre",
+        "canonical": "#B28329",
+        "tonalRamp": [
+          "#34250A",
+          "#573E11",
+          "#825F1C",
+          "#B28329",
+          "#CA9E49",
+          "#DBB975",
+          "#ECD6A9",
+          "#F9F1DF"
+        ]
+      },
+      "warm-gold-dark": {
+        "role": "tertiary",
+        "displayName": "Warm Gold on Dark",
+        "canonical": "#E2BA6A",
+        "tonalRamp": [
+          "#382A0E",
+          "#5D4719",
+          "#886928",
+          "#B58E3D",
+          "#E2BA6A",
+          "#EBD094",
+          "#F4E3BC",
+          "#FBF5E8"
+        ]
+      },
+      "mineral-mist": {
+        "role": "neutral",
+        "displayName": "Mineral Mist",
+        "canonical": "#F1F3EE",
+        "tonalRamp": [
+          "#1F241E",
+          "#3A4238",
+          "#5A6458",
+          "#7E897B",
+          "#A5AEA2",
+          "#C9CFC6",
+          "#E2E6DE",
+          "#F1F3EE"
+        ]
+      },
+      "mineral-cream": {
+        "role": "neutral",
+        "displayName": "Mineral Cream",
+        "canonical": "#FAFBF8",
+        "tonalRamp": [
+          "#222520",
+          "#40453E",
+          "#62685F",
+          "#888E84",
+          "#AFB4AC",
+          "#D2D6CF",
+          "#EAEDE8",
+          "#FAFBF8"
+        ]
+      },
+      "sage-wash": {
+        "role": "neutral",
+        "displayName": "Sage Wash",
+        "canonical": "#E6ECE4",
+        "tonalRamp": [
+          "#1B251B",
+          "#324231",
+          "#4F644E",
+          "#718770",
+          "#97AA96",
+          "#BDCABC",
+          "#D6DFD4",
+          "#E6ECE4"
+        ]
+      },
+      "pine-ink": {
+        "role": "neutral",
+        "displayName": "Pine Ink",
+        "canonical": "#11211A",
+        "tonalRamp": [
+          "#0B1611",
+          "#11211A",
+          "#21382E",
+          "#375347",
+          "#557266",
+          "#7E988D",
+          "#B2C5BD",
+          "#E7EFEA"
+        ]
+      },
+      "pine-ink-muted": {
+        "role": "neutral",
+        "displayName": "Pine Ink Muted",
+        "canonical": "#354D42",
+        "tonalRamp": [
+          "#131D19",
+          "#22332B",
+          "#354D42",
+          "#4E6A5D",
+          "#6F8B7E",
+          "#97AFA4",
+          "#C3D3CC",
+          "#ECF2EF"
+        ]
+      },
+      "mist-on-pine": {
+        "role": "neutral",
+        "displayName": "Mist on Pine",
+        "canonical": "#F2F4EF",
+        "tonalRamp": [
+          "#1E231D",
+          "#394137",
+          "#596357",
+          "#7D877A",
+          "#A4ADA1",
+          "#C8CEC5",
+          "#E2E6DF",
+          "#F2F4EF"
+        ]
+      },
+      "sage-on-pine": {
+        "role": "neutral",
+        "displayName": "Sage on Pine",
+        "canonical": "#C2D4C9",
+        "tonalRamp": [
+          "#1A261F",
+          "#2F4337",
+          "#496354",
+          "#678473",
+          "#8AA696",
+          "#ACC3B6",
+          "#C2D4C9",
+          "#EAF1EC"
+        ]
+      },
+      "hairline-light": {
+        "role": "neutral",
+        "displayName": "Hairline Light",
+        "canonical": "rgba(20, 42, 33, 0.14)",
+        "tonalRamp": [
+          "#142A21",
+          "#284439",
+          "#426155",
+          "#638075",
+          "#89A298",
+          "#B2C4BD",
+          "#D6E0DC",
+          "#EFF3F1"
+        ]
+      },
+      "hairline-strong": {
+        "role": "neutral",
+        "displayName": "Hairline Strong",
+        "canonical": "rgba(20, 42, 33, 0.28)",
+        "tonalRamp": [
+          "#142A21",
+          "#284439",
+          "#426155",
+          "#638075",
+          "#89A298",
+          "#B2C4BD",
+          "#D6E0DC",
+          "#EFF3F1"
+        ]
+      },
+      "hairline-on-pine": {
+        "role": "neutral",
+        "displayName": "Hairline on Pine",
+        "canonical": "rgba(242, 244, 239, 0.18)",
+        "tonalRamp": [
+          "#1E231D",
+          "#394137",
+          "#596357",
+          "#7D877A",
+          "#A4ADA1",
+          "#C8CEC5",
+          "#E2E6DF",
+          "#F2F4EF"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero thesis headline (#hero-heading) splitting ink and botanical moss lines."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Primary architectural band section titles (.section-title)."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Open-source repository feature titles (.repo-title) and trajectory column headers."
+      },
+      "publication-title": {
+        "displayName": "Publication Title",
+        "purpose": "Peer-reviewed journal article titles (.paper-title) in Spectral serif."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Hero lead statement and section introductions constrained to 50ch-62ch."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running narrative copy, repository descriptions, and timeline details."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Interactive header controls, language buttons, seed label, and navigation items."
+      },
+      "mono": {
+        "displayName": "Mono",
+        "purpose": "Tabular machine-verifiable identifiers: seed codes, repo slugs, DOIs, and dates."
+      }
+    },
+    "shadows": [
+      {
+        "name": "portrait-plate",
+        "value": "0 20px 48px rgba(17, 33, 26, 0.16)",
+        "purpose": "Lifts the cream-bordered portrait plate cleanly off the procedural hero SVG weave."
+      },
+      {
+        "name": "cta-crimson-glow",
+        "value": "0 10px 26px rgba(184, 36, 56, 0.24)",
+        "purpose": "Subtle tinted elevation beneath the primary crimson GitHub CTA button."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Primary deceleration curve shared across all hover, toggle, and seed transitions."
+      },
+      {
+        "name": "duration-micro",
+        "value": "0.2s",
+        "purpose": "Links, buttons, seed pill, and language switch hover/active feedback."
+      },
+      {
+        "name": "duration-lens",
+        "value": "0.22s",
+        "purpose": "Parametric lens preset button background and foreground transition."
+      },
+      {
+        "name": "duration-seed",
+        "value": "0.45s",
+        "purpose": "Synchronized surface and accent color transitions when cycling data-seed harmonies."
+      },
+      {
+        "name": "duration-brand-mark",
+        "value": "0.6s",
+        "purpose": "45-degree geometric rotation of the SVG stepped-diamond brand mark on hover."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "0.01ms",
+        "purpose": "Collapsed transition and animation ceiling under prefers-reduced-motion: reduce."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "mobile",
+        "value": "720px"
+      },
+      {
+        "name": "tablet",
+        "value": "960px"
+      },
+      {
+        "name": "container-max",
+        "value": "1140px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Signal crimson pill CTA reserved for primary GitHub and email conversions.",
+      "html": "<a class=\"ds-btn-primary\" href=\"#github\"><svg class=\"ds-icon\" viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z\"/></svg><span>Explore GitHub</span><svg class=\"ds-icon-sm\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 17 17 7\"/><path d=\"M7 7h10v10\"/></svg></a>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; gap: 0.55rem; padding: 0.85rem 1.45rem; border-radius: 999px; background: var(--accent, #B82438); color: #FAFBF8; font-family: \"Manrope\", system-ui, sans-serif; font-size: 0.9375rem; font-weight: 700; letter-spacing: -0.005em; text-decoration: none; box-shadow: 0 10px 26px rgba(184, 36, 56, 0.24); transition: background-color 0.2s cubic-bezier(0.16, 1, 0.3, 1), transform 0.2s cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn-primary:hover { background: var(--accent-hover, #961A2B); transform: translateY(-1px); } .ds-btn-primary:active { transform: translateY(0); } .ds-btn-primary:focus-visible { outline: 2px solid var(--accent, #B82438); outline-offset: 3px; } .ds-icon { width: 1.125rem; height: 1.125rem; flex-shrink: 0; } .ds-icon-sm { width: 0.95rem; height: 0.95rem; flex-shrink: 0; }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Translucent mineral-cream pill button for secondary navigation on light grounds.",
+      "html": "<a class=\"ds-btn-secondary\" href=\"#research\">Publications &amp; Lattes</a>",
+      "css": ".ds-btn-secondary { display: inline-flex; align-items: center; gap: 0.55rem; padding: 0.85rem 1.45rem; border-radius: 999px; border: 1px solid var(--line-strong, rgba(20, 42, 33, 0.28)); background: rgba(250, 251, 248, 0.88); color: var(--ink, #11211A); font-family: \"Manrope\", system-ui, sans-serif; font-size: 0.9375rem; font-weight: 700; letter-spacing: -0.005em; text-decoration: none; transition: border-color 0.2s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.2s cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn-secondary:hover { border-color: var(--pine, #1E4032); background: #FFFFFF; } .ds-btn-secondary:active { background: var(--ground, #F1F3EE); } .ds-btn-secondary:focus-visible { outline: 2px solid var(--accent, #B82438); outline-offset: 3px; }"
+    },
+    {
+      "name": "Light Inverted Button",
+      "kind": "button",
+      "refersTo": "button-light",
+      "description": "Mineral-cream pill button with deep pine ink for secondary actions inside dark pine bands.",
+      "html": "<div class=\"ds-pine-wrap\"><a class=\"ds-btn-light\" href=\"#repos\"><span>View all repositories on GitHub</span><svg class=\"ds-icon-sm\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 17 17 7\"/><path d=\"M7 7h10v10\"/></svg></a></div>",
+      "css": ".ds-pine-wrap { display: inline-block; padding: 1rem; border-radius: 14px; background: var(--pine-deep, #13281F); } .ds-btn-light { display: inline-flex; align-items: center; gap: 0.55rem; padding: 0.85rem 1.45rem; border-radius: 999px; background: var(--surface, #FAFBF8); color: var(--pine-deep, #13281F); font-family: \"Manrope\", system-ui, sans-serif; font-size: 0.9375rem; font-weight: 700; text-decoration: none; transition: background-color 0.2s cubic-bezier(0.16, 1, 0.3, 1), transform 0.2s cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn-light:hover { background: #FFFFFF; transform: translateY(-1px); } .ds-btn-light:active { transform: translateY(0); } .ds-btn-light:focus-visible { outline: 2px solid var(--accent, #B82438); outline-offset: 3px; } .ds-icon-sm { width: 0.95rem; height: 0.95rem; flex-shrink: 0; }"
+    },
+    {
+      "name": "Parametric Seed Pill",
+      "kind": "custom",
+      "refersTo": "seed-pill",
+      "description": "Interactive header trigger displaying the active crimson seed beacon and tabular mono seed code.",
+      "html": "<button type=\"button\" class=\"ds-seed-pill\"><span class=\"ds-seed-dot\" aria-hidden=\"true\"></span><span class=\"ds-seed-label\">SEED</span><code class=\"ds-seed-code\">KM-2026</code><svg class=\"ds-icon-sm\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M21 12a9 9 0 1 1-2.64-6.36\"/><path d=\"M21 3v6h-6\"/></svg></button>",
+      "css": ".ds-seed-pill { display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.42rem 0.78rem; border-radius: 999px; border: 1px solid var(--line-strong, rgba(20, 42, 33, 0.28)); background: var(--surface, #FAFBF8); color: var(--ink, #11211A); font-family: \"Manrope\", system-ui, sans-serif; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.04em; cursor: pointer; transition: border-color 0.2s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.2s cubic-bezier(0.16, 1, 0.3, 1), transform 0.2s cubic-bezier(0.16, 1, 0.3, 1); } .ds-seed-pill:hover { border-color: var(--accent, #B82438); background: #FFFFFF; } .ds-seed-pill:active { transform: scale(0.98); } .ds-seed-pill:focus-visible { outline: 2px solid var(--accent, #B82438); outline-offset: 3px; } .ds-seed-dot { width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--accent, #B82438); } .ds-seed-label { color: var(--ink-muted, #354D42); font-weight: 600; } .ds-seed-code { font-family: \"JetBrains Mono\", ui-monospace, monospace; font-size: 0.75rem; font-weight: 500; font-variant-numeric: tabular-nums; } .ds-icon-sm { width: 0.95rem; height: 0.95rem; flex-shrink: 0; }"
+    },
+    {
+      "name": "Bilingual Language Switch",
+      "kind": "nav",
+      "refersTo": "lang-toggle-active",
+      "description": "Segmented EN / PT pill control toggling client-side translations and document language.",
+      "html": "<div class=\"ds-lang-switch\" role=\"group\" aria-label=\"Language switch\"><button type=\"button\" class=\"ds-lang-btn\" aria-pressed=\"true\">EN</button><button type=\"button\" class=\"ds-lang-btn\" aria-pressed=\"false\">PT</button></div>",
+      "css": ".ds-lang-switch { display: inline-flex; align-items: center; padding: 0.2rem; border-radius: 999px; border: 1px solid var(--line-strong, rgba(20, 42, 33, 0.28)); background: var(--surface, #FAFBF8); } .ds-lang-btn { padding: 0.28rem 0.65rem; border-radius: 999px; border: none; background: transparent; font-family: \"Manrope\", system-ui, sans-serif; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.04em; color: var(--ink-muted, #354D42); cursor: pointer; transition: background-color 0.2s cubic-bezier(0.16, 1, 0.3, 1), color 0.2s cubic-bezier(0.16, 1, 0.3, 1); } .ds-lang-btn:hover { color: var(--ink, #11211A); } .ds-lang-btn[aria-pressed=\"true\"] { background: var(--pine, #1E4032); color: var(--ink-on-pine, #F2F4EF); } .ds-lang-btn:focus-visible { outline: 2px solid var(--accent, #B82438); outline-offset: 2px; }"
+    },
+    {
+      "name": "Parametric Lens Rail",
+      "kind": "nav",
+      "refersTo": "lens-button-active",
+      "description": "Fold-anchoring domain selector that synchronizes content focus with its paired seed harmony.",
+      "html": "<div class=\"ds-lens-rail\"><div class=\"ds-lens-buttons\"><button type=\"button\" class=\"ds-lens-btn ds-is-active\" aria-pressed=\"true\"><span class=\"ds-lens-dot\" aria-hidden=\"true\"></span>Overview</button><button type=\"button\" class=\"ds-lens-btn\" aria-pressed=\"false\"><span class=\"ds-lens-dot\" aria-hidden=\"true\"></span>Research to Code</button><button type=\"button\" class=\"ds-lens-btn\" aria-pressed=\"false\"><span class=\"ds-lens-dot\" aria-hidden=\"true\"></span>Scholarship &amp; DOIs</button></div><span class=\"ds-lens-status\">Seed KM-2026 · full trajectory synchronized</span></div>",
+      "css": ".ds-lens-rail { display: flex; align-items: center; justify-content: space-between; gap: 0.85rem; flex-wrap: wrap; padding: 0.5rem 0.65rem 0.5rem 0.5rem; border-radius: 999px; background: rgba(250, 251, 248, 0.92); border: 1px solid var(--line, rgba(20, 42, 33, 0.14)); font-family: \"Manrope\", system-ui, sans-serif; } .ds-lens-buttons { display: flex; align-items: center; gap: 0.35rem; flex-wrap: wrap; } .ds-lens-btn { display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.48rem 0.92rem; border: none; border-radius: 999px; background: transparent; color: var(--ink-muted, #354D42); font-size: 0.84rem; font-weight: 600; cursor: pointer; transition: background-color 0.22s cubic-bezier(0.16, 1, 0.3, 1), color 0.22s cubic-bezier(0.16, 1, 0.3, 1); } .ds-lens-btn:hover { color: var(--ink, #11211A); background: var(--moss-soft, rgba(59, 111, 86, 0.14)); } .ds-lens-btn.ds-is-active { background: var(--pine, #1E4032); color: var(--ink-on-pine, #F2F4EF); } .ds-lens-btn:focus-visible { outline: 2px solid var(--accent, #B82438); outline-offset: 2px; } .ds-lens-dot { width: 0.45rem; height: 0.45rem; border-radius: 50%; background: var(--moss, #3B6F56); opacity: 0.6; } .ds-lens-btn.ds-is-active .ds-lens-dot { background: var(--warm-on-dark, #E2BA6A); opacity: 1; } .ds-lens-status { padding-inline: 0.75rem; font-size: 0.8125rem; color: var(--ink-muted, #354D42); }"
+    },
+    {
+      "name": "Repository Feature Card",
+      "kind": "card",
+      "refersTo": "repo-card",
+      "description": "Dark pine-band feature card pairing mono repo metadata, research bridge tag, and stepped-diamond corner echo.",
+      "html": "<div class=\"ds-pine-stage\"><article class=\"ds-repo-card\"><svg class=\"ds-repo-weave\" viewBox=\"0 0 180 180\" aria-hidden=\"true\"><polygon points=\"148,90 166.6,108.6 166.6,129.4 187.4,129.4 206,148 187.4,166.6 166.6,166.6 166.6,187.4 148,206 129.4,187.4 129.4,166.6 108.6,166.6 90,148 108.6,129.4 129.4,129.4 129.4,108.6\" fill=\"none\" stroke=\"#E2BA6A\" stroke-opacity=\"0.35\" stroke-width=\"1\"/></svg><div class=\"ds-repo-meta\"><code class=\"ds-repo-path\">deaballe / professor-strix</code><span class=\"ds-repo-stack\">Python · Multi-Model Workflow</span></div><h3 class=\"ds-repo-title\">Professor Strix</h3><p class=\"ds-repo-desc\">Realistic multi-model academic peer-review simulation skill for researchers.</p><div class=\"ds-repo-bridge\"><span class=\"ds-bridge-tag\">Research × AI Engineering</span><a class=\"ds-repo-cta\" href=\"#repo\">Inspect repository</a></div></article></div>",
+      "css": ".ds-pine-stage { padding: 1.25rem; border-radius: 20px; background: var(--pine-deep, #13281F); font-family: \"Manrope\", system-ui, sans-serif; } .ds-repo-card { position: relative; overflow: hidden; display: flex; flex-direction: column; padding: 1.75rem; border-radius: 18px; background: rgba(255, 255, 255, 0.045); border: 1px solid var(--line-on-pine, rgba(242, 244, 239, 0.18)); color: var(--ink-on-pine, #F2F4EF); } .ds-repo-weave { position: absolute; right: -18px; bottom: -18px; width: 150px; height: 150px; opacity: 0.55; pointer-events: none; } .ds-repo-meta { display: flex; justify-content: space-between; gap: 0.75rem; flex-wrap: wrap; padding-bottom: 0.85rem; margin-bottom: 1rem; border-bottom: 1px solid var(--line-on-pine, rgba(242, 244, 239, 0.18)); } .ds-repo-path { font-family: \"JetBrains Mono\", ui-monospace, monospace; font-size: 0.8125rem; color: var(--warm-on-dark, #E2BA6A); } .ds-repo-stack { font-family: \"JetBrains Mono\", ui-monospace, monospace; font-size: 0.75rem; color: var(--ink-on-pine-muted, #C2D4C9); } .ds-repo-title { margin: 0 0 0.75rem; font-size: 1.5rem; font-weight: 800; letter-spacing: -0.02em; line-height: 1.2; } .ds-repo-desc { margin: 0 0 1.4rem; font-size: 0.96rem; line-height: 1.62; color: var(--ink-on-pine-muted, #C2D4C9); } .ds-repo-bridge { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-top: 1rem; border-top: 1px solid var(--line-on-pine, rgba(242, 244, 239, 0.18)); } .ds-bridge-tag { padding: 0.25rem 0.7rem; border-radius: 999px; background: rgba(255, 255, 255, 0.09); font-size: 0.8125rem; font-weight: 600; } .ds-repo-cta { font-size: 0.9rem; font-weight: 700; color: var(--warm-on-dark, #E2BA6A); text-decoration: none; } .ds-repo-cta:hover { color: #FFFFFF; text-decoration: underline; } .ds-repo-cta:focus-visible { outline: 2px solid var(--accent, #B82438); outline-offset: 3px; }"
+    },
+    {
+      "name": "DOI Citation Badge",
+      "kind": "chip",
+      "refersTo": "doi-badge",
+      "description": "Compact 6px-radius monospace citation badge anchoring each peer-reviewed ledger row.",
+      "html": "<a class=\"ds-doi-badge\" href=\"#doi\"><code>10.1108/jic-04-2019-0077</code><svg class=\"ds-icon-xs\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 17 17 7\"/><path d=\"M7 7h10v10\"/></svg></a>",
+      "css": ".ds-doi-badge { display: inline-flex; align-items: center; gap: 0.35rem; padding: 0.35rem 0.7rem; border-radius: 6px; border: 1px solid var(--line, rgba(20, 42, 33, 0.14)); background: var(--surface, #FAFBF8); color: var(--pine, #1E4032); font-family: \"JetBrains Mono\", ui-monospace, monospace; font-size: 0.78rem; text-decoration: none; transition: border-color 0.2s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.2s cubic-bezier(0.16, 1, 0.3, 1); } .ds-doi-badge:hover { border-color: var(--pine, #1E4032); background: #FFFFFF; } .ds-doi-badge:active { background: var(--ground, #F1F3EE); } .ds-doi-badge:focus-visible { outline: 2px solid var(--accent, #B82438); outline-offset: 3px; } .ds-icon-xs { width: 0.85rem; height: 0.85rem; flex-shrink: 0; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Living Seed",
+    "overview": "Grounded in warm mineral mist, deep pine ink, and woven stepped-diamond geometry, the Living Seed system bridges scholarly authority with hands-on software engineering. Rather than treating visual identity as static chrome, four deterministic parametric seeds—each pairing a WCAG-verified botanical palette with a browser-rendered SVG dot-matrix and stepped-diamond weave—synchronize the header mark, hero coordinate field, section lattice divider, and repository card weaves in real time.\n\nThe interface alternates high-contrast light editorial bands (mineral mist and soft sage) with committed deep forest-pine showcase regions so open-source instruments, peer-reviewed publications, and operational track records each carry clear architectural weight. Signal crimson is held in strict reserve as an invariant beacon for active seed states, focus rings, and primary GitHub and email actions.\n\nThe system explicitly rejects rigid bureaucratic CV tables, generic dark-neon developer portfolios, and decorative stock illustration. Every typographic shift, hairline divider, and interactive lens control serves evidence-first verification across English and Portuguese.",
+    "keyCharacteristics": [
+      "Parametric identity engine: four curated seeds (KM-2026, PLS-2020, GOV-2025, OS-2018) coordinate CSS custom properties and procedural SVG weaves in real time.",
+      "Committed architectural bands: alternating mineral mist (#F1F3EE), deep forest pine (#13281F), and soft sage (#E6ECE4) replace diffuse card-on-gray layouts.",
+      "Tri-voice typography: geometric Manrope for display and UI structure, Spectral serif exclusively for peer-reviewed publication titles, and tabular JetBrains Mono for codes, repositories, years, and DOIs.",
+      "Invariant crimson signal: #B82438 stays constant across every seed harmony and is restricted to active seed indicators, keyboard focus rings, and primary conversion actions.",
+      "Zero-build static resilience: native CSS custom properties, inline procedural SVG geometry, client-side EN/PT-BR parity, and full prefers-reduced-motion compliance."
+    ],
+    "rules": [
+      {
+        "name": "The Invariant Signal Rule",
+        "body": "Reserve signal crimson (#B82438, hover #961A2B) exclusively for primary conversion CTAs (GitHub profile and email), the active seed indicator dot, focus-visible outlines, and deterministic focal nodes inside procedural SVGs. Because crimson never shifts across the four parametric seeds, its scarcity guarantees instant visual hierarchy on both light mist and deep pine bands.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tinted Ink Rule",
+        "body": "Never use flat neutral gray or pure black (#000000) for text or structural lines. Every ink (#11211A, #354D42) and hairline (rgba(20, 42, 33, 0.14) and 0.28) carries a deep pine undertone on light grounds, while dark bands step up to mineral-tinted light inks (#F2F4EF, #C2D4C9) so contrast remains crisp and organic across all four seed harmonies.",
+        "section": "colors"
+      },
+      {
+        "name": "The Three-Voice Division Rule",
+        "body": "Assign each typeface a strict, non-overlapping semantic job: Manrope handles all headings, body prose, and interactive controls; Spectral serif appears solely on peer-reviewed journal titles inside the research ledger; JetBrains Mono with tabular numerals is reserved for machine-verifiable identifiers (seed codes, repository slugs, DOIs, and dates).",
+        "section": "typography"
+      },
+      {
+        "name": "The Band-Before-Shadow Rule",
+        "body": "Establish hierarchy primarily through full-width tonal bands and 1px tinted hairlines rather than drop shadows. Reserve box-shadows strictly for focal anchors that sit over procedural geometry or demand primary click gravity—specifically the framed portrait plate and the primary crimson CTA button.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Procedural Weave Rule",
+        "body": "Generate all brand marks, ambient coordinate fields, section dividers, and card corner echoes mathematically in SVG from the active seed parameters (stepped-diamond polygons and polar dot-matrices). Never substitute static raster backdrops or stretched organic waves for the stepped-diamond lattice.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do synchronize all page surfaces and SVG weaves through html[data-seed=\"0|1|2|3\"] so palette hues, lattice spacing, and radial geometry stay cohesive across every seed state.",
+      "Do keep primary conversions in signal crimson (#B82438) with mineral cream text (#FAFBF8) and pill geometry (999px radius) so GitHub and email actions stand out immediately.",
+      "Do pair JetBrains Mono (font-variant-numeric: tabular-nums) with structured identifiers—seed codes, GitHub slugs, publication years, timeline periods, and DOI links.",
+      "Do set peer-reviewed journal titles in Spectral serif (weight 500, line-height 1.35) inside the three-column paper ledger to distinguish scholarly artifacts from UI headings.",
+      "Do preserve keyboard accessibility across all controls using the 2px solid #B82438 focus-visible outline (3px offset), aria-pressed state attributes, and aria-live=\"polite\" seed status announcements.",
+      "Do honor @media (prefers-reduced-motion: reduce) by collapsing all transition durations to 0.01ms and disabling smooth scrolling."
+    ],
+    "donts": [
+      "Don't use pure black (#000000), flat neutral grays, or un-tinted border colors on any band; maintain the pine-tinted ink and hairline vocabulary (#11211A, #354D42, rgba(20, 42, 33, 0.14)).",
+      "Don't apply signal crimson (#B82438) to decorative headings, body text, or secondary tags; overusing it erodes the scarcity that anchors primary CTAs and active seed beacons.",
+      "Don't introduce generic drop shadows on ledger rows, timeline entries, or directory lists; let tonal bands (#F1F3EE, #13281F, #E6ECE4) and 1px hairlines organize vertical rhythm.",
+      "Don't replace procedural SVG icons or stepped-diamond weaves with icon font libraries, emoji glyphs, or stretched sine-wave dividers.",
+      "Don't introduce kickers, uppercase eyebrow banners, or synthetic metrics above section headings; lead each section directly with its bold Manrope headline and concise intro.",
+      "Don't break client-side static portability or bilingual parity: every visible text string and interactive status message must resolve cleanly in both English (en) and Portuguese (pt-BR) without a build step."
+    ]
+  },
+  "designMdFingerprint": {
+    "algorithm": "sha256",
+    "normalization": "lf-v1",
+    "digest": "05ba3c2845ad7c7c2631a169137ee31aee0f08c71ec606f7683f69ca0e5e1b84"
+  }
+}
